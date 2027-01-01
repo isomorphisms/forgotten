@@ -1,0 +1,12 @@
+{
+  "schema_version": 1, "name": "replay",
+  "parameters": {
+    "python": {"required":true}, "driver": {"required":true},
+    "job": {"required":true}, "cache": {"required":true}
+  },
+  "required_stages": ["recorded-output","reflow"],
+  "stages": [
+    {"kind":"command","name":"recorded-output","argv":["{{python}}","{{driver}}","replay","{{job}}","{{cache}}"]},
+    {"kind":"command","name":"reflow","argv":["{{python}}","{{driver}}","reflow","{{job}}","{{cache}}"]}
+  ]
+}

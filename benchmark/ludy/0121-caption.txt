@@ -1,0 +1,9 @@
+Fig. 22. Zeuner Diagram for Valve Analysis
+a knowledge of the valve motion without the complex mathematical
+expressions that such a discussion would entail. The most useful
+of these various diagrams is that devised by Zeuner and, to avoid
+complexity, we shall confine ourselves to a discussion of this dia-
+gram alone. The eccentric rod is assumed to be of infinite length,
+and the positions of the crank are shown on the diagrams. The
+displacement of the piston can easily be found if the ratio of crank
+to connecting rod is known.

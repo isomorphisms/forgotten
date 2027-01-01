@@ -1,0 +1,11 @@
+candidate	character_edits	characters	CER	word_edits	words	WER
+run/raw.txt	4	1988	0.002012	3	340	0.008824
+run/level.txt	9	1988	0.004527	5	340	0.014706
+run/restored.txt	4	1988	0.002012	2	340	0.005882
+run/raw-caption.txt	0	532	0.000000	0	92	0.000000
+run/restored-caption.txt	3	532	0.005639	2	92	0.021739
+run/print.txt	4	1988	0.002012	2	340	0.005882
+run/best/raw.txt	6	1988	0.003018	6	340	0.017647
+run/best/print.txt	3	1988	0.001509	2	340	0.005882
+run/best/raw-caption.txt	0	532	0.000000	0	92	0.000000
+run/best/restored-caption.txt	2	532	0.003759	1	92	0.010870

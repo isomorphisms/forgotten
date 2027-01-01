@@ -1,0 +1,15 @@
+module Restore
+
+Shade : Type
+Shade = Bits8
+
+record Paper where
+  constructor Estimated
+  background : Shade
+
+restore : Paper → Shade → Shade
+restore paper sample =
+  let intensity : Int = cast sample
+      deficit : Int = max 0 (cast paper.background − intensity − 12)
+      darkness : Int = max ((max 0 (160 − intensity) × 255 + 80) `div` 160) ((deficit × 3 + 1) `div` 2)
+  in cast (max 0 (255 − darkness))

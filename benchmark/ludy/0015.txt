@@ -1,0 +1,34 @@
+PART I
+STEAM ENGINE INDICATORS
+INTRODUCTION
+The steam engine indicator is an instrument designed to make
+an accurate graphical diagram of the pressure of the steam in the
+engine cylinder at all points of the stroke. This diagram affords a
+means for studying the performance of the steam engine.
+The indicator serves two very important purposes, although
+many other results are obtained by its use. (1) In the hands of an
+experienced engineer, it enables him to discover any defects in the
+design or setting of the valve mechanism. (2) It also indicates
+whether the steam ports are large enough and, in fact, a proper inter-
+pretation will disclose the exact condition of the design and operation.
+Thus the engineer can determine whether any change in the
+operation of the moving parts is advisable.
+The information that may be obtained by an intelligent use of
+the indicator is of very great value to the engineer. The power of
+the engine at any time and under any condition may be deter-
+mined; many facts can be accurately obtained that could not be
+secured in any other way; many things about the steam engine
+that before seemed mysterious are now made clear. Its value is so
+universally recognized that almost all builders of steam engines
+apply indicators to their engines and adjust the valves and moving
+parts before sending the engine away from their factories. For
+these and other reasons which might be mentioned, it is seen that
+the indicator has played no small part in the development of the
+steam engine.
+In the early development of the steam engine by James Watt,
+he realized that some means should be provided whereby the internal
+action of the steam, valves, etc., could be watched or their behavior
+interpreted. As a result of this apparent need, the indicator was
+devised, the first forms being crude in their construction but the
+underlying principles being the same as are found today in the mod-
+ern instrument. It is, therefore, of interest to note that the changes

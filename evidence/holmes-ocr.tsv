@@ -1,0 +1,8 @@
+candidate	character_edits	characters	CER	word_edits	words	WER
+reference.txt	0	1145	0.000000	0	206	0.000000
+run/control.txt	1	1145	0.000873	1	206	0.004854
+/dev/null	1145	1145	1.000000	206	206	1.000000
+run/clean.txt	0	1145	0.000000	0	206	0.000000
+run/damaged.txt	16	1145	0.013974	6	206	0.029126
+run/level.txt	12	1145	0.010480	4	206	0.019417
+run/restored.txt	11	1145	0.009607	3	206	0.014563
