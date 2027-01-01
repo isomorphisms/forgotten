@@ -1,0 +1,12 @@
+{
+  "schema_version": 1, "name": "recognize",
+  "parameters": {
+    "python": {"required":true}, "driver": {"required":true},
+    "job": {"required":true}, "cache": {"required":true}
+  },
+  "required_stages": ["model-tesseract-eng","reflow"],
+  "stages": [
+    {"kind":"command","name":"model-tesseract-eng","argv":["{{python}}","{{driver}}","infer","{{job}}","{{cache}}"]},
+    {"kind":"command","name":"reflow","argv":["{{python}}","{{driver}}","reflow","{{job}}","{{cache}}"]}
+  ]
+}

@@ -1,0 +1,26 @@
+module OcrDistance
+
+import Data.List
+import Data.Text
+
+-- Fill the costs for one extra observed unit, from left to right.
+extend : Eq unit ⇒ unit → List unit → List Number → Number → List Number
+extend observed (expected :: remaining) (diagonal :: above :: costs) left =
+  let change = if observed ≟ expected then diagonal else S diagonal
+      current = min change (S (min left above)) in
+      current :: extend observed remaining (above :: costs) current
+extend _ _ _ _ = []
+
+distance : Eq unit ⇒ List unit → List unit → Number
+distance reference observed =
+  let start = [0 .. length reference]
+      finish = foldl advance start observed in
+      foldl (\_, cost ⇒ cost) 0 finish
+  where
+    advance : List Number → unit → List Number
+    advance [] _ = []
+    advance previous@(first :: _) next =
+      S first :: extend next reference previous (S first)
+
+main : IO ()
+main = printLn (distance (unpack "valve") (unpack "va1ve"))

@@ -1,0 +1,3 @@
+key	file	revision
+fast	eng.traineddata	tesseract-ocr/tessdata_fast@88169441a5a6de8aa40939d709b3db1ab4270774
+best	best/eng.traineddata	tesseract-ocr/tessdata_best@62367fe704461011109aafb29855b0ebb74b6f3d

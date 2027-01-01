@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "name": "facsimile",
+  "parameters": {
+    "python": {"required": true}, "driver": {"required": true},
+    "job": {"required": true}, "cache": {"required": true}
+  },
+  "required_stages": ["verify-source", "restore", "print"],
+  "stages": [
+    {"name":"verify-source","kind":"command","argv":["{{python}}","{{driver}}","verify-source","{{job}}","{{cache}}"]},
+    {"name":"restore","kind":"command","argv":["{{python}}","{{driver}}","restore","{{job}}","{{cache}}"]},
+    {"name":"print","kind":"command","argv":["{{python}}","{{driver}}","print","{{job}}","{{cache}}"]}
+  ]
+}
